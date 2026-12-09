@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Life Counter
+  - Wall
+  - Ground
+  - Launcher
+  - Motherboard 1
+  - Motherboard 2
+  - Motherboard 3
+  - Motherboard 4
+  - Motherboard 5
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Glitch Ball
+  - Player
+  - Enemy
+  - Player Death
+  - Projectile
+  - Teleport Animation
+  - Camera
+  - Boss Player Detector
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
